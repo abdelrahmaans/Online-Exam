@@ -3,8 +3,11 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
+    "prestart": "npm run build:auth",
     "start": "ng serve",
-    "build": "ng build",
+    "build:auth": "ng build auth",
+    "build:app": "ng build basics",
+    "build": "npm run build:auth && npm run build:app",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },

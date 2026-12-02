@@ -28,13 +28,13 @@ ng generate --help
 
 ## Building
 
-To build the project run:
+To build the project and its local `auth` library run:
 
 ```bash
-ng build
+npm run build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+This builds the local `auth` library first and then compiles the application into the `dist/` directory. The same command should be used by CI/CD providers such as Vercel.
 
 ## Running unit tests
 
